@@ -1,0 +1,19 @@
+name: Daily Cafe Loyalty Offers
+
+on:
+  schedule:
+    # 04:00 UTC = 09:30 AM IST daily
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+jobs:
+  send-offers:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger /api/cron/send-offers
+        run: |
+          curl --fail --silent --show-error \
+            -X POST \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" \
+            -H "Content-Type: application/json" \
+            "${{ secrets.APP_URL }}/api/cron/send-offers"

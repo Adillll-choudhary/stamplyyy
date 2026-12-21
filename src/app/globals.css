@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --font-jakarta: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+  --font-inter: "Inter", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-oswald: "Oswald", "Arial Narrow", system-ui, sans-serif;
+  --font-caveat: "Caveat", cursive;
+  --font-jetbrains: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background-color: #f3f6fb;
+  color: #0b0f17;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Signature Apple Mesh Ambient Background: peach (#FFE8DC), periwinkle (#DCE8FF), mint (#DCF5EE) */
+.apple-mesh-bg {
+  background-color: #f4f7fc;
+  background-image:
+    radial-gradient(at 6% 8%, #ffe8dc 0px, transparent 48%),
+    radial-gradient(at 94% 6%, #dce8ff 0px, transparent 50%),
+    radial-gradient(at 88% 52%, #dcf5ee 0px, transparent 46%),
+    radial-gradient(at 14% 64%, #dce8ff 0px, transparent 48%),
+    radial-gradient(at 52% 96%, #ffe8dc 0px, transparent 46%);
+  background-attachment: fixed;
+}
+
+/* Back-compat aliases pointing to rich Apple mesh */
+.bloom-sky-backdrop {
+  background-color: #f4f7fc;
+  background-image:
+    radial-gradient(at 6% 8%, #ffe8dc 0px, transparent 48%),
+    radial-gradient(at 94% 6%, #dce8ff 0px, transparent 50%),
+    radial-gradient(at 88% 52%, #dcf5ee 0px, transparent 46%),
+    radial-gradient(at 14% 64%, #dce8ff 0px, transparent 48%),
+    radial-gradient(at 52% 96%, #ffe8dc 0px, transparent 46%);
+  background-attachment: fixed;
+}
+
+.sky-aura-backdrop {
+  background-color: #f4f7fc;
+  background-image:
+    radial-gradient(at 8% 8%, #ffe8dc 0px, transparent 48%),
+    radial-gradient(at 90% 6%, #dce8ff 0px, transparent 48%),
+    radial-gradient(at 84% 84%, #dcf5ee 0px, transparent 48%),
+    radial-gradient(at 14% 88%, #dce8ff 0px, transparent 48%);
+  background-attachment: fixed;
+}
+
+.pastel-backdrop {
+  background-color: #f4f7fc;
+  background-image:
+    radial-gradient(at 8% 8%, #ffe8dc 0px, transparent 48%),
+    radial-gradient(at 92% 10%, #dce8ff 0px, transparent 48%),
+    radial-gradient(at 84% 88%, #dcf5ee 0px, transparent 48%);
+  background-attachment: fixed;
+}
+
+/* Layered Apple Glassmorphism Surfaces */
+.glass-card {
+  background: rgba(255, 255, 255, 0.58);
+  backdrop-filter: blur(40px) saturate(160%);
+  -webkit-backdrop-filter: blur(40px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow:
+    0 24px 60px rgba(15, 23, 42, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.82);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.glass-tile {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.58);
+}
+
+.dark-glass-pill {
+  background: rgba(11, 15, 23, 0.92);
+  backdrop-filter: blur(28px) saturate(160%);
+  -webkit-backdrop-filter: blur(28px) saturate(160%);
+  box-shadow: 0 16px 36px rgba(11, 15, 23, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.sky-glass {
+  background: rgba(255, 255, 255, 0.62);
+  backdrop-filter: blur(36px) saturate(150%);
+  -webkit-backdrop-filter: blur(36px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  box-shadow:
+    0 20px 44px -18px rgba(15, 23, 42, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+}
+
+.glossy-orb {
+  background:
+    radial-gradient(circle at 32% 26%, rgba(190, 232, 255, 0.95) 0%, rgba(56, 130, 246, 0.9) 34%, #1d4ed8 68%, #0c235c 100%);
+  box-shadow:
+    0 10px 24px -6px rgba(37, 99, 235, 0.6),
+    inset 0 2px 5px rgba(255, 255, 255, 0.7),
+    inset 0 -4px 8px rgba(10, 24, 64, 0.55);
+}
+
+/* Wide Apple display headline tracking */
+.apple-hero-title {
+  font-size: clamp(2.75rem, 6vw, 4.75rem);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
